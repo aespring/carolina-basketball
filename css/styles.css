@@ -1,0 +1,512 @@
+html {
+    background-color: floralwhite;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    background-color: floralwhite;
+    color: black;
+    font-family: 'Libre Franklin', 'Franklin Gothic Medium', Arial, sans-serif;
+}
+
+.site-header,
+.site-header .navbar,
+.site-header .navbar-menu {
+    background-color: #13294B;
+}
+
+.site-header .navbar-brand {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+@media (max-width: 1023px) {
+    .site-header .navbar-brand {
+        width: 100%;
+    }
+}
+
+.site-title {
+    flex: 1 1 0;
+    min-width: 0;
+    align-self: center;
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: ghostwhite;
+}
+
+.site-header .navbar-burger {
+    flex-shrink: 0;
+    color: ghostwhite;
+}
+
+.site-header .navbar-item {
+    color: ghostwhite;
+}
+
+.site-header a.navbar-item:hover,
+.site-header a.navbar-item:focus,
+.site-header .navbar-burger:hover,
+.site-header .navbar-burger:focus {
+    background-color: #7BAFD4;
+    color: #13294B;
+    outline: 3px solid ghostwhite;
+    outline-offset: -3px;
+}
+
+.page-title {
+    margin: 0.5rem 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.more-link {
+    align-self: flex-end;
+    max-width: 95%;
+    margin: 0.5rem;
+    padding: 0.5rem;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    color: ghostwhite;
+    background-color: #13294B;
+    overflow-wrap: anywhere;
+}
+
+.more-link:hover,
+.more-link:focus {
+    color: ghostwhite;
+    background-color: indigo;
+    outline: 3px solid #13294B;
+    outline-offset: 2px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    box-sizing: border-box;
+    background-color: #7BAFD4;
+    border: 2px solid black;
+}
+
+.home-grid .panel {
+    margin: 0;
+}
+
+.panel h2 {
+    margin: 0.5rem 0;
+    padding-left: 1rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.player-list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0.25rem;
+    margin: 0 0.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.player-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.player-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+.player-caption,
+.player-stat,
+.player-info {
+    margin: 0;
+    padding: 0.125rem;
+    font-size: 0.6rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.player-caption {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+    background-color: floralwhite;
+    border: 1px solid black;
+}
+
+.stat-card {
+    background-color: floralwhite;
+    border: 1px solid black;
+}
+
+.stat-card .player-caption {
+    flex-direction: column;
+    background: none;
+    border: none;
+}
+
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin: 0 0.5rem 0.5rem;
+}
+
+.metric {
+    margin: 0;
+    padding: 0.5rem 0.25rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    background-color: floralwhite;
+    border: 1px solid black;
+}
+
+.recruiting-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0.5rem 1rem;
+}
+
+.recruit-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0.25rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.recruit-list {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+.recruit {
+    margin: 0;
+    padding: 0.25rem;
+    font-size: 0.7rem;
+    background-color: floralwhite;
+    border: 1px solid black;
+    overflow-wrap: anywhere;
+}
+
+.recruit + .recruit {
+    margin-top: 2rem;
+}
+
+.roster-page,
+.sheet-page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0.5rem;
+    box-sizing: border-box;
+}
+
+.roster-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.25rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.roster-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.roster-info {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.25rem 0.125rem;
+    background-color: floralwhite;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.roster-name,
+.roster-stat {
+    margin: 0;
+    font-size: 0.6rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.roster-name {
+    font-weight: bold;
+}
+
+.roster-name span {
+    display: block;
+}
+
+.sheet-frame {
+    border: 2px solid black;
+    background-color: floralwhite;
+}
+
+.sheet-scroll {
+    width: fit-content;
+    max-width: 100%;
+    max-height: 75vh;
+    overflow: auto;
+    scrollbar-gutter: stable;
+}
+
+.sheet-scroll:focus {
+    outline: 3px solid #13294B;
+    outline-offset: 2px;
+}
+
+.sheet {
+    display: grid;
+}
+
+.stats-sheet {
+    grid-template-columns: 200px repeat(10, 60px);
+}
+
+.schedule-sheet {
+    grid-template-columns: 70px 60px 60px 200px 120px 80px;
+}
+
+.mini-schedule {
+    grid-template-columns: 70px 55px minmax(110px, 1fr) 85px;
+}
+
+.sheet-row {
+    display: contents;
+}
+
+.sheet-cell {
+    padding: 0.4rem 0.5rem;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    border-right: 1px solid #13294B;
+    border-bottom: 1px solid #13294B;
+    background-color: floralwhite;
+}
+
+.sheet-cell:last-child {
+    border-right: none;
+}
+
+.sheet-cell:empty::before {
+    content: "\00a0";
+}
+
+.sheet-row:nth-child(odd):not(.sheet-head) .sheet-cell {
+    background-color: #dbe8f3;
+}
+
+.sheet-head .sheet-cell {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    font-weight: bold;
+    color: ghostwhite;
+    background-color: #13294B;
+}
+
+.sheet-player {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    text-align: left;
+    font-weight: bold;
+}
+
+.sheet-head .sheet-player {
+    z-index: 2;
+}
+
+.sheet-opponent {
+    text-align: left;
+}
+
+.sheet .sheet-row:not(.sheet-head) .sheet-cell.win {
+    background-color: #c8f0c8;
+}
+
+.sheet .sheet-row:not(.sheet-head) .sheet-cell.loss {
+    background-color: #f6c6c6;
+}
+
+.mini-schedule-frame {
+    margin: 0 0.5rem;
+}
+
+.mini-schedule .sheet-cell {
+    padding: 0.35rem 0.25rem;
+    font-size: 0.8rem;
+}
+
+.mini-schedule .sheet-head .sheet-cell {
+    position: static;
+}
+
+@media (min-width: 480px) {
+    .site-title {
+        font-size: 1.35rem;
+    }
+
+    .player-caption,
+    .player-stat,
+    .player-info {
+        font-size: 0.8rem;
+    }
+
+    .metric {
+        font-size: 1rem;
+    }
+
+    .recruit {
+        font-size: 0.85rem;
+    }
+
+    .roster-name,
+    .roster-stat {
+        font-size: 0.8rem;
+    }
+
+    .mini-schedule .sheet-cell {
+        padding: 0.35rem 0.5rem;
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 769px) {
+    .site-title {
+        font-size: 1.5rem;
+    }
+
+    .metric-grid {
+        flex: 1;
+    }
+
+    .metric {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem 0.25rem;
+    }
+
+    .home-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "roster schedule"
+            "stats schedule"
+            "recruiting schedule"
+            "recruiting metrics";
+        max-width: 2200px;
+        margin: 0 auto;
+    }
+
+    .panel-roster {
+        grid-area: roster;
+    }
+
+    .panel-stats {
+        grid-area: stats;
+    }
+
+    .panel-schedule {
+        grid-area: schedule;
+    }
+
+    .panel-metrics {
+        grid-area: metrics;
+    }
+
+    .panel-recruiting {
+        grid-area: recruiting;
+    }
+
+    .roster-page {
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    .roster-name span {
+        display: inline;
+    }
+
+    .roster-name,
+    .roster-stat {
+        white-space: nowrap;
+    }
+
+    .sheet-page {
+        max-width: 70%;
+        margin: 0 auto;
+    }
+
+    .sheet-scroll {
+        max-height: none;
+    }
+}
+
+@media (min-width: 1200px) {
+    .player-caption,
+    .player-stat,
+    .player-info {
+        font-size: 1rem;
+    }
+
+    .metric {
+        font-size: 1.35rem;
+    }
+
+    .recruit {
+        font-size: 1rem;
+    }
+
+    .roster-page {
+        max-width: 55%;
+    }
+
+    .roster-name,
+    .roster-stat {
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carolina Basketball</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/navbar.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="navbar-brand">
+            <h1 class="site-title">North Carolina Tar Heels Basketball</h1>
+            <button class="navbar-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="navbar-menu" id="navMenu">
+            <div class="navbar-end">
+                <a class="navbar-item" href="index.html" aria-current="page">Home</a>
+                <a class="navbar-item" href="roster.html">Roster</a>
+                <a class="navbar-item" href="stats.html">Stats</a>
+                <a class="navbar-item" href="schedule.html">Schedule</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="home-grid">
+    <section class="panel panel-roster">
+        <h2>Starting Five</h2>
+        <ul class="player-list">
+            <li class="player-card">
+                <img class="player-image" src="images/terrence-brown.webp" alt="Terrence Brown">
+                <p class="player-caption">Terrence Brown</p>
+            </li>
+            <li class="player-card">
+                <img class="player-image" src="images/matt-able.webp" alt="Matt Able">
+                <p class="player-caption">Matt Able</p>
+            </li>
+            <li class="player-card">
+                <img class="player-image" src="images/maximo-adams.webp" alt="Maximo Adams">
+                <p class="player-caption">Maximo Adams</p>
+            </li>
+            <li class="player-card">
+                <img class="player-image" src="images/jarin-stevenson.webp" alt="Jarin Stevenson">
+                <p class="player-caption">Jarin Stevenson</p>
+            </li>
+            <li class="player-card">
+                <img class="player-image" src="images/sayon-keita.webp" alt="Sayon Keita">
+                <p class="player-caption">Sayon Keita</p>
+            </li>
+        </ul>
+
+        <a class="more-link" href="roster.html">View Full Roster</a>
+    </section>
+
+    <section class="panel panel-stats">
+        <h2>Stat Leaders</h2>
+        <ul class="player-list">
+            <li class="player-card stat-card">
+                <p class="player-caption"><span>Terrence</span> <span>Brown</span></p>
+                <p class="player-stat">16.6 PTS</p>
+            </li>
+            <li class="player-card stat-card">
+                <p class="player-caption"><span>Maximo</span> <span>Adams</span></p>
+                <p class="player-stat">7.2 REB</p>
+            </li>
+            <li class="player-card stat-card">
+                <p class="player-caption"><span>Neo</span> <span>Avdalas</span></p>
+                <p class="player-stat">3.8 AST</p>
+            </li>
+            <li class="player-card stat-card">
+                <p class="player-caption"><span>Terrence</span> <span>Brown</span></p>
+                <p class="player-stat">1.8 STL</p>
+            </li>
+            <li class="player-card stat-card">
+                <p class="player-caption"><span>Sayon</span> <span>Keita</span></p>
+                <p class="player-stat">1.8 BLK</p>
+            </li>
+        </ul>
+        <a class="more-link" href="stats.html">View All Player Stats</a>
+    </section>
+
+    <section class="panel panel-schedule">
+        <h2>Schedule</h2>
+        <div class="sheet-frame mini-schedule-frame">
+            <div class="sheet mini-schedule" role="table" aria-label="Recent and upcoming games">
+                <div class="sheet-row sheet-head" role="row">
+                    <span class="sheet-cell" role="columnheader">Date</span>
+                    <span class="sheet-cell" role="columnheader">Site</span>
+                    <span class="sheet-cell sheet-opponent" role="columnheader">Opponent</span>
+                    <span class="sheet-cell" role="columnheader">Result</span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">11-13</span>
+                    <span class="sheet-cell" role="cell">H</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Georgia</span>
+                    <span class="sheet-cell loss" role="cell">L 70-78</span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">11-20</span>
+                    <span class="sheet-cell" role="cell">H</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Marshall</span>
+                    <span class="sheet-cell win" role="cell">W 88-72</span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">11-23</span>
+                    <span class="sheet-cell" role="cell">H</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Monmouth</span>
+                    <span class="sheet-cell win" role="cell">W 85-45</span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">11-27</span>
+                    <span class="sheet-cell" role="cell">N</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">West Virginia</span>
+                    <span class="sheet-cell loss" role="cell">L 59-72</span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">12-01</span>
+                    <span class="sheet-cell" role="cell">H</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Arkansas</span>
+                    <span class="sheet-cell loss" role="cell">L 82-83</span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">12-06</span>
+                    <span class="sheet-cell" role="cell">H</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Butler</span>
+                    <span class="sheet-cell" role="cell"></span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">12-12</span>
+                    <span class="sheet-cell" role="cell">A</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Georgetown</span>
+                    <span class="sheet-cell" role="cell"></span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">12-15</span>
+                    <span class="sheet-cell" role="cell">N</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">NC State</span>
+                    <span class="sheet-cell" role="cell"></span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">12-19</span>
+                    <span class="sheet-cell" role="cell">N</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">Kentucky</span>
+                    <span class="sheet-cell" role="cell"></span>
+                </div>
+                <div class="sheet-row" role="row">
+                    <span class="sheet-cell" role="cell">12-21</span>
+                    <span class="sheet-cell" role="cell">H</span>
+                    <span class="sheet-cell sheet-opponent" role="cell">The Citadel</span>
+                    <span class="sheet-cell" role="cell"></span>
+                </div>
+            </div>
+        </div>
+        <a class="more-link" href="schedule.html">View Full Schedule</a>
+    </section>
+
+    <section class="panel panel-metrics">
+        <h2>Metrics</h2>
+        <div class="metric-grid">
+            <p class="metric">KenPom: #54</p>
+            <p class="metric">T-Rank: #43</p>
+            <p class="metric">EvanMiya: #57</p>
+            <p class="metric">WAB: -0.7 (#112)</p>
+        </div>
+    </section>
+
+    <section class="panel panel-recruiting">
+        <h2>Recruiting</h2>
+        <div class="recruiting-layout">
+            <ul class="recruit-cards">
+                <li class="player-card">
+                    <img class="player-image" src="images/demarcus-henry.webp" alt="DeMarcus Henry">
+                    <p class="player-caption">DeMarcus Henry</p>
+                    <p class="player-info">5★ SF (#4)</p>
+                </li>
+                <li class="player-card">
+                    <img class="player-image" src="images/cj-rosser.webp" alt="CJ Rosser">
+                    <p class="player-caption">CJ Rosser</p>
+                    <p class="player-info">5★ PF (#2)</p>
+                </li>
+            </ul>
+            <ul class="recruit-list">
+                <li class="recruit">Nasir Anderson 5★ PG (#8)</li>
+                <li class="recruit">Paul Osaruyi 5★ C (#19)</li>
+                <li class="recruit">AJ Williams 5★ SF (#5)</li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>
